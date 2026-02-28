@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoxDeck Recorder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="title-wrap">
+        <p class="label">VOXDECK AGENT</p>
+        <h1>Voice Studio</h1>
+      </header>
+
+      <section class="split" aria-label="Voice interface">
+        <button id="pttButton" class="panel mic-panel" type="button" aria-label="Toggle microphone">
+          <span class="panel-title" aria-hidden="true">YOU</span>
+          <span class="mic-center">
+            <svg class="mic-icon" viewBox="0 0 14 15" aria-hidden="true">
+              <g class="mic-shape">
+                <rect x="5" y="0" width="4" height="1" />
+                <rect x="4" y="1" width="6" height="1" />
+                <rect x="3" y="2" width="8" height="1" />
+                <rect x="3" y="3" width="8" height="1" />
+                <rect x="3" y="4" width="8" height="1" />
+                <rect x="3" y="5" width="8" height="1" />
+                <rect x="3" y="6" width="8" height="1" />
+                <rect x="4" y="7" width="6" height="1" />
+                <rect x="5" y="8" width="4" height="1" />
+                <rect x="6" y="9" width="2" height="1" />
+                <rect x="6" y="10" width="2" height="1" />
+                <rect x="4" y="11" width="6" height="1" />
+                <rect x="3" y="12" width="8" height="1" />
+                <rect x="2" y="13" width="10" height="1" />
+              </g>
+              <g class="mic-fill">
+                <rect x="5" y="2" width="4" height="1" />
+                <rect x="4" y="3" width="6" height="1" />
+                <rect x="4" y="4" width="6" height="1" />
+                <rect x="4" y="5" width="6" height="1" />
+                <rect x="4" y="6" width="6" height="1" />
+                <rect x="5" y="7" width="4" height="1" />
+              </g>
+            </svg>
+            <span class="mic-dots" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </span>
+        </button>
+
+        <section class="agent-column">
+          <section id="agentPanel" class="panel agent-panel" aria-label="Agent response">
+            <span class="panel-title">AGENT</span>
+            <span class="audio-bars" aria-hidden="true">
+              <span style="--i: 0"></span>
+              <span style="--i: 1"></span>
+              <span style="--i: 2"></span>
+              <span style="--i: 3"></span>
+              <span style="--i: 4"></span>
+              <span style="--i: 5"></span>
+              <span style="--i: 6"></span>
+              <span style="--i: 7"></span>
+              <span style="--i: 8"></span>
+              <span style="--i: 9"></span>
+              <span style="--i: 10"></span>
+              <span style="--i: 11"></span>
+              <span style="--i: 12"></span>
+              <span style="--i: 13"></span>
+              <span style="--i: 14"></span>
+              <span style="--i: 15"></span>
+            </span>
+            <svg class="speaker-icon" viewBox="0 0 18 15" aria-hidden="true">
+              <g class="speaker-shape">
+                <rect x="1" y="5" width="1" height="1" />
+                <rect x="1" y="6" width="1" height="1" />
+                <rect x="1" y="7" width="1" height="1" />
+                <rect x="1" y="8" width="1" height="1" />
+                <rect x="1" y="9" width="1" height="1" />
+                <rect x="2" y="5" width="1" height="1" />
+                <rect x="2" y="6" width="1" height="1" />
+                <rect x="2" y="7" width="1" height="1" />
+                <rect x="2" y="8" width="1" height="1" />
+                <rect x="2" y="9" width="1" height="1" />
+                <rect x="3" y="5" width="1" height="1" />
+                <rect x="3" y="6" width="1" height="1" />
+                <rect x="3" y="7" width="1" height="1" />
+                <rect x="3" y="8" width="1" height="1" />
+                <rect x="3" y="9" width="1" height="1" />
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="4" y="5" width="1" height="1" />
+                <rect x="4" y="6" width="1" height="1" />
+                <rect x="4" y="7" width="1" height="1" />
+                <rect x="4" y="8" width="1" height="1" />
+                <rect x="4" y="9" width="1" height="1" />
+                <rect x="4" y="10" width="1" height="1" />
+                <rect x="5" y="3" width="1" height="1" />
+                <rect x="5" y="4" width="1" height="1" />
+                <rect x="5" y="5" width="1" height="1" />
+                <rect x="5" y="6" width="1" height="1" />
+                <rect x="5" y="7" width="1" height="1" />
+                <rect x="5" y="8" width="1" height="1" />
+                <rect x="5" y="9" width="1" height="1" />
+                <rect x="5" y="10" width="1" height="1" />
+                <rect x="5" y="11" width="1" height="1" />
+                <rect x="6" y="2" width="1" height="1" />
+                <rect x="6" y="3" width="1" height="1" />
+                <rect x="6" y="4" width="1" height="1" />
+                <rect x="6" y="5" width="1" height="1" />
+                <rect x="6" y="6" width="1" height="1" />
+                <rect x="6" y="7" width="1" height="1" />
+                <rect x="6" y="8" width="1" height="1" />
+                <rect x="6" y="9" width="1" height="1" />
+                <rect x="6" y="10" width="1" height="1" />
+                <rect x="6" y="11" width="1" height="1" />
+                <rect x="6" y="12" width="1" height="1" />
+                <rect x="7" y="2" width="1" height="1" />
+                <rect x="7" y="3" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+                <rect x="7" y="5" width="1" height="1" />
+                <rect x="7" y="6" width="1" height="1" />
+                <rect x="7" y="7" width="1" height="1" />
+                <rect x="7" y="8" width="1" height="1" />
+                <rect x="7" y="9" width="1" height="1" />
+                <rect x="7" y="10" width="1" height="1" />
+                <rect x="7" y="11" width="1" height="1" />
+                <rect x="7" y="12" width="1" height="1" />
+                <rect x="8" y="3" width="1" height="1" />
+                <rect x="8" y="4" width="1" height="1" />
+                <rect x="8" y="5" width="1" height="1" />
+                <rect x="8" y="6" width="1" height="1" />
+                <rect x="8" y="7" width="1" height="1" />
+                <rect x="8" y="8" width="1" height="1" />
+                <rect x="8" y="9" width="1" height="1" />
+                <rect x="8" y="10" width="1" height="1" />
+                <rect x="8" y="11" width="1" height="1" />
+                <rect x="9" y="4" width="1" height="1" />
+                <rect x="9" y="5" width="1" height="1" />
+                <rect x="9" y="6" width="1" height="1" />
+                <rect x="9" y="7" width="1" height="1" />
+                <rect x="9" y="8" width="1" height="1" />
+                <rect x="9" y="9" width="1" height="1" />
+                <rect x="9" y="10" width="1" height="1" />
+              </g>
+              <g class="speaker-fill">
+                <rect x="2" y="6" width="1" height="1" />
+                <rect x="2" y="7" width="1" height="1" />
+                <rect x="2" y="8" width="1" height="1" />
+                <rect x="3" y="6" width="1" height="1" />
+                <rect x="3" y="7" width="1" height="1" />
+                <rect x="3" y="8" width="1" height="1" />
+                <rect x="4" y="5" width="1" height="1" />
+                <rect x="4" y="6" width="1" height="1" />
+                <rect x="4" y="7" width="1" height="1" />
+                <rect x="4" y="8" width="1" height="1" />
+                <rect x="4" y="9" width="1" height="1" />
+                <rect x="5" y="4" width="1" height="1" />
+                <rect x="5" y="5" width="1" height="1" />
+                <rect x="5" y="6" width="1" height="1" />
+                <rect x="5" y="7" width="1" height="1" />
+                <rect x="5" y="8" width="1" height="1" />
+                <rect x="5" y="9" width="1" height="1" />
+                <rect x="5" y="10" width="1" height="1" />
+                <rect x="6" y="3" width="1" height="1" />
+                <rect x="6" y="4" width="1" height="1" />
+                <rect x="6" y="5" width="1" height="1" />
+                <rect x="6" y="6" width="1" height="1" />
+                <rect x="6" y="7" width="1" height="1" />
+                <rect x="6" y="8" width="1" height="1" />
+                <rect x="6" y="9" width="1" height="1" />
+                <rect x="6" y="10" width="1" height="1" />
+                <rect x="6" y="11" width="1" height="1" />
+                <rect x="7" y="3" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+                <rect x="7" y="5" width="1" height="1" />
+                <rect x="7" y="6" width="1" height="1" />
+                <rect x="7" y="7" width="1" height="1" />
+                <rect x="7" y="8" width="1" height="1" />
+                <rect x="7" y="9" width="1" height="1" />
+                <rect x="7" y="10" width="1" height="1" />
+                <rect x="7" y="11" width="1" height="1" />
+                <rect x="8" y="4" width="1" height="1" />
+                <rect x="8" y="5" width="1" height="1" />
+                <rect x="8" y="6" width="1" height="1" />
+                <rect x="8" y="7" width="1" height="1" />
+                <rect x="8" y="8" width="1" height="1" />
+                <rect x="8" y="9" width="1" height="1" />
+                <rect x="8" y="10" width="1" height="1" />
+              </g>
+              <g class="speaker-wave wave-a">
+                <rect x="11" y="5" width="1" height="1" />
+                <rect x="11" y="6" width="1" height="1" />
+                <rect x="11" y="8" width="1" height="1" />
+                <rect x="11" y="9" width="1" height="1" />
+                <rect x="12" y="4" width="1" height="1" />
+                <rect x="12" y="10" width="1" height="1" />
+                <rect x="13" y="5" width="1" height="1" />
+                <rect x="13" y="9" width="1" height="1" />
+              </g>
+              <g class="speaker-wave wave-b">
+                <rect x="14" y="4" width="1" height="1" />
+                <rect x="14" y="5" width="1" height="1" />
+                <rect x="14" y="9" width="1" height="1" />
+                <rect x="14" y="10" width="1" height="1" />
+                <rect x="15" y="3" width="1" height="1" />
+                <rect x="15" y="11" width="1" height="1" />
+                <rect x="16" y="4" width="1" height="1" />
+                <rect x="16" y="10" width="1" height="1" />
+                <rect x="17" y="6" width="1" height="1" />
+                <rect x="17" y="8" width="1" height="1" />
+              </g>
+            </svg>
+          </section>
+
+          <section id="agentSubPanel" class="panel agent-sub-panel" aria-label="Agent secondary panel">
+            <span class="panel-title">AGENT OUTPUT</span>
+            <div class="agent-sub-content" aria-hidden="true">
+              <span class="agent-line short"></span>
+              <span class="agent-line long"></span>
+              <span class="agent-line mid"></span>
+            </div>
+          </section>
+        </section>
+      </section>
+
+      <p id="status" class="status" aria-live="polite">Agent idle</p>
+      <p class="hint">Click the mic to start or stop. <kbd>Space</kbd> toggles.</p>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
